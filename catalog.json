@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "generated": "2026-12-22T13:48:56.177Z",
+  "mods": [
+    {
+      "id": "com.smesh.speedhack",
+      "name": "Speedhack",
+      "version": "1.0.0",
+      "developer": "Smesh",
+      "description": "Speeds the whole game up or slows it down: camera, physics and obstacles. Change it live from the mod's page.",
+      "native": true,
+      "tags": [
+        "gameplay"
+      ],
+      "size": 317311,
+      "sha256": "95da4b5a6632d4f9369f5dc712074ccddb2d24c887b37ff62261764f93478287",
+      "url": "/packages/com.smesh.speedhack/1.0.0.smesh",
+      "published": "2026-12-22T13:48:56.177Z"
+    }
+  ]
+}
